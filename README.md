@@ -2,7 +2,7 @@
 
 <H3>Name: ILAIYADEEPAN K </H3>
 <H3>Register no: 212223230080</H3>
-<H3>Date: 30.9.2025 </H3>
+<H3>Date: 10.11.2025 </H3>
 
 # AIM:
 To perform real-time object detection using a trained YOLO v4 model through your laptop camera.
